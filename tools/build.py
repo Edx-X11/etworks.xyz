@@ -35,12 +35,13 @@ def shown_host(site):
 
 CATEGORY = {"Desktop app": "BusinessApplication", "VRChat": "MultimediaApplication", "VRChat and apps": "UtilitiesApplication",
             "Command line": "DeveloperApplication", "Minecraft": "GameApplication", "Theme": "DesignApplication",
-            "File format": "UtilitiesApplication", "Discord bot": "CommunicationApplication", "Linux": "DeveloperApplication",
+            "File format": "UtilitiesApplication", "Discord bot": "CommunicationApplication", "Chat app": "CommunicationApplication", "Linux": "DeveloperApplication",
             "Web app": "UtilitiesApplication", "Game": "GameApplication", "Operating system": "OperatingSystem",
             "Desktop theme": "DesignApplication", "Package repository": "DeveloperApplication"}
 OS = {"quill": "Windows, macOS, Linux", "videorbi": "VRChat (Unity)", "weather": "VRChat (Unity), Windows, Linux, Chrome, Firefox",
       "rbi": "Windows, macOS, Linux", "mc": "Windows, Linux, OpenBSD; Minecraft", "rose": "Windows, macOS, Linux",
       "terrain": "Windows 7 to 11, macOS, Linux, FreeBSD",
+      "thistledown": "Windows, macOS, Linux, FreeBSD, web",
       "rbicrate": "Windows, macOS, Linux", "script": "Linux, Windows, macOS (Java 21)", "mnh": "Linux (Docker)", "gromfetch": "Linux, Windows", "repo": "Arch Linux",
       "seeds": "Web, Java 21; VRChat (Unity)", "days": "Web, Python 3.10+; VRChat (Unity)",
       "guess": "Web, Python 3.10+; VRChat (Unity)", "arcade": "Web, Python 3.10+; VRChat (Unity)",
