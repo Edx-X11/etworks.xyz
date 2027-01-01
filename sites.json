@@ -14,7 +14,7 @@
      "summary": "One Creator Companion listing for all my VRChat packages: VideoRBI, CommonRBI and EDX Live Weather.",
      "live": true, "now": "https://github.com/Edx-X11/vpm", "repo": "Edx-X11/vpm"},
     {"host": "weather", "name": "EDX Live Weather", "kind": "VRChat and apps",
-     "summary": "Live weather for VRChat worlds, with matching apps for Windows, the Linux terminal and the browser toolbar.",
+     "summary": "Live weather for VRChat worlds, with matching apps for Windows, Mac, the Linux terminal and the browser toolbar.",
      "live": true, "now": "https://edx-x11.github.io/E_DX-s-weather-script/", "repo": "Edx-X11/E_DX-s-weather-script"},
     {"host": "rbi", "name": "RBI Archive", "kind": "Command line",
      "summary": "A single-file tool for archiving project folders, searching Minecraft seeds, checking VRChat projects and showing live weather.",
